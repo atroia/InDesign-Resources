@@ -54,7 +54,7 @@ _AppleScript_
 ## Book design
 
 ### Books
-- _The Complete Manual of Typography_ by James Felici - <https://www.peachpit.com/store/complete-manual-of-typography-a-guide-to-setting-perfect-9780321773265> & [Internet Archive](https://archive.org/details/completemanualof0000feli)
+- _The Complete Manual of Typography_ by James Felici - [Internet Archive](https://archive.org/details/completemanualof0000feli)
 - _The Form of the Book: Essays on the Morality of Good Design_ by Jan Tschichold - [Internet Archive](https://ia601506.us.archive.org/10/items/the-form-of-the-book-jan-tschichold/The%20Form%20of%20the%20Book%20%28Jan%20Tschichold%29.pdf)
 - _On Book Design_ by Richard Hendel
 - _Designing Books: Practice and Theory_ by Jost Hochuli & Robin Kinross
