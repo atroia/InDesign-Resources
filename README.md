@@ -40,7 +40,7 @@ _AppleScript_
 - Shane Stanley’s AppleScript Libraries - <https://latenightsw.com/freeware/>
 
 ### Websites
-- InDesign Special Characters (PDF) - <https://www.indiscripts.com//blog/public/data/idcs4-special-characters/en_InDesignCS4-CS5-SpecialChars.pdf>
+- InDesign Special Characters and Metacharacters (PDF) - <https://www.indiscripts.com//blog/public/data/idcs4-special-characters/en_InDesignCS4-CS5-SpecialChars.pdf>
 - AppleScript Key Codes - <https://eastmanreference.com/complete-list-of-applescript-key-codes>
 - Kari Janson XML Scripting Guide - <https://carijansen.com/indesign-xml-reference-guide/>
 - Scripting MacOS with Javascript - <https://mikebian.co/scripting-macos-with-javascript-automation/>
