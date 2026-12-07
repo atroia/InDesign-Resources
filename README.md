@@ -4,6 +4,7 @@
 ### Object Models / Guides
 _ExtendScript_
 - Current InDesign Object Model - <https://www.indesignjs.de/indesignapi/indesign/>
+- Adobe CC Extensibility Directory - <https://docsforadobe.dev>
 - InDesign CS3 Object Model - <https://documentation.help/InDesign-CS3/pe_ExportFormat.html>
 - Adobe Extend Scripting Guide - <https://extendscript.docsforadobe.dev>
 - Peter Kahrel ScriptUI Guide - [https://indd.adobe.com/view/a0207571-ff5b-4bbf-a540-07079bd21d75](https://indd.adobe.com/view/a0207571-ff5b-4bbf-a540-07079bd21d75)
@@ -13,8 +14,12 @@ _ExtendScript_
 _AppleScript_
 - AppleScript Language Guide - <https://developer.apple.com/library/archive/documentation/AppleScript/Conceptual/AppleScriptLangGuide/introduction/ASLR_intro.html>
 - InDesign CS6 Applescripting Guide (PDF) - <https://applescriptlibrary.wordpress.com/wp-content/uploads/2013/11/indesign_scriptingguide_as.pdf>
+- AppleScript Foundation framework - <https://developer.apple.com/documentation/foundation>
+- AppleScript Library Examples - <https://macosxautomation.com/mavericks/libraries/examples.html>
+- Introduction to AppleScript libraries - <https://github.com/AppleScript-Library-Project/library-listing>
 
-### Free Scripts
+### Free Scripts / Software
+- Script Debugger - <https://latenightsw.com>
 - Peter Kahrel - [https://creativepro.com/indesignscripts/](https://creativepro.com/indesignscripts/)
 - indiscripts - [https://indiscripts.com](https://indiscripts.com)
 - Keith Gilbert - [https://www.gilbertconsulting.com/scripts](https://www.gilbertconsulting.com/scripts) 
@@ -29,21 +34,45 @@ _AppleScript_
 - Creative Pro - [https://creativepro.com/links_resources/](https://creativepro.com/links_resources/)
 - InDesign Community Script Project - [https://github.com/AdobeInDesignScripts/directory](https://github.com/AdobeInDesignScripts/directory)
 
+### Websites
+- AppleScript Key Codes - <https://eastmanreference.com/complete-list-of-applescript-key-codes>
+- Kari Janson XML Scripting Guide - <https://carijansen.com/indesign-xml-reference-guide/>
+
 ### Books
 - *InDesign CS5 Automation Using XML & JavaScript* by Grant Gamble
-- *AppleScript 1-2-3* by Sal Soghoian
+- _AppleScript 1-2-3_ by Sal Soghoian
+- _Javascript for InDesign_ by Peter Kahrel
 - *AppleScripting Adobe InDesign* - <https://yourscriptdr.com/applescript/>
 
 
 ## Book design
-### Scripts
-- Fit Baseline - [https://fitbaseline.com](https://fitbaseline.com)
+### Free Scripts
 - Multi-Find/Change [https://www.automatication.com/?id=24#install](https://www.automatication.com/?id=24#install)
 - Note Navigator - <https://www.kerntiff.co.uk/free-stuff/notenavigator>
 - StyLighter - <https://www.indiscripts.com/post/2013/11/stylighter-1-4-for-indesign-cs4-cs5-cs6-cc>
 - setUpBaselineGrid - <https://github.com/RolandDreger/indesign-set-up-baseline-grid>
 
-### Books / Resources
-- Complete Manual of Typography - <https://www.peachpit.com/store/complete-manual-of-typography-a-guide-to-setting-perfect-9780321773265> & [Internet Archive] (https://archive.org/details/completemanualof0000feli) 
+### Books
+- _The Complete Manual of Typography_ by James Felici - <https://www.peachpit.com/store/complete-manual-of-typography-a-guide-to-setting-perfect-9780321773265> & [Internet Archive](https://archive.org/details/completemanualof0000feli)
+- _The Form of the Book: Essays on the Morality of Good Design_ by Jan Tschichold - [Internet Archive](https://ia601506.us.archive.org/10/items/the-form-of-the-book-jan-tschichold/The%20Form%20of%20the%20Book%20%28Jan%20Tschichold%29.pdf)
+- _On Book Design_ by Richard Hendel
+- _Designing Books: Practice and Theory_ by Jost Hochuli & Robin Kinross
+- _The Design of Books_ by Debbie Berne
+- _Mastering Regular Expressions_ by
+
+### Websites
+- Fit Baseline - [https://fitbaseline.com](https://fitbaseline.com)
+- Keep Options - <https://www.ikkydesign.com/the-power-of-keep-options/>
 - Text Justification settings - <https://type-ed.com/resources/rag-right/2015/10/01/secret-setting-balanced-block-copy>
 - regex101 - [https://regex101.com](https://regex101.com)
+- Symbl - <https://symbl.cc>
+
+### Inspiration
+- _House of Leaves_ by Mark Danielewski
+- _Destinations: Essays from Rolling Stone_ by Jan Morris
+- _In Suspension_ by John C. Tarpey
+- _The End of Print_ by David Carson
+- _MTIV: Process, Inspiration, and Practice for the New Media Designer_ by Hillman Curtis
+- _watching words move_ by Ivan Chermayeff
+- _ABC3D_ by Marion Bataille
+
