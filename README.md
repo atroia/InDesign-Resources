@@ -5,51 +5,51 @@ This is a collection of books and websites that are my go-to's when I need inspi
 ## Scripting
 ### Object Models / Guides
 _ExtendScript_
-- Current InDesign Object Model - <https://www.indesignjs.de/indesignapi/indesign/>
-- Adobe CC Extensibility Directory - <https://docsforadobe.dev>
-- InDesign CS3 Object Model - <https://documentation.help/InDesign-CS3/pe_ExportFormat.html>
-- Adobe Extend Scripting Guide - <https://extendscript.docsforadobe.dev>
+- Current InDesign Object Model - [Link](https://www.indesignjs.de/indesignapi/indesign/)
+- Adobe CC Extensibility Directory - [Link](https://docsforadobe.dev)
+- InDesign CS3 Object Model - [Link](https://documentation.help/InDesign-CS3/pe_ExportFormat.html)
+- Adobe Extend Scripting Guide - [Link](https://extendscript.docsforadobe.dev)
 - Peter Kahrel ScriptUI Guide - [https://indd.adobe.com/view/a0207571-ff5b-4bbf-a540-07079bd21d75](https://indd.adobe.com/view/a0207571-ff5b-4bbf-a540-07079bd21d75)
-- ScriptUI by Joonas - <https://scriptui.joonas.me> (only works in Chrome) & [Github](https://github.com/joonaspaakko/ScriptUI-Dialog-Builder-Joonas)
+- ScriptUI by Joonas - [Link](https://scriptui.joonas.me) (only works in Chrome) & [Github](https://github.com/joonaspaakko/ScriptUI-Dialog-Builder-Joonas)
 	- GUI ExtendScript ScriptUI builder
 
 _AppleScript_
-- AppleScript Language Guide - <https://developer.apple.com/library/archive/documentation/AppleScript/Conceptual/AppleScriptLangGuide/introduction/ASLR_intro.html>
-- InDesign CS6 Applescripting Guide (PDF) - <https://applescriptlibrary.wordpress.com/wp-content/uploads/2013/11/indesign_scriptingguide_as.pdf>
-- AppleScript Foundation framework - <https://developer.apple.com/documentation/foundation>
-- AppleScript Library Examples - <https://macosxautomation.com/mavericks/libraries/examples.html>
-- Introduction to AppleScript libraries - <https://github.com/AppleScript-Library-Project/library-listing>
-- Mac Scripting Guide - <https://developer.apple.com/library/archive/documentation/LanguagesUtilities/Conceptual/MacAutomationScriptingGuide/index.html#//apple_ref/doc/uid/TP40016239-CH56-SW1>
+- AppleScript Language Guide - [Link](https://developer.apple.com/library/archive/documentation/AppleScript/Conceptual/AppleScriptLangGuide/introduction/ASLR_intro.html)
+- InDesign CS6 Applescripting Guide (PDF) - [Link](https://applescriptlibrary.wordpress.com/wp-content/uploads/2013/11/indesign_scriptingguide_as.pdf)
+- AppleScript Foundation framework - [Link](https://developer.apple.com/documentation/foundation)
+- AppleScript Library Examples - [Link](https://macosxautomation.com/mavericks/libraries/examples.html)
+- Introduction to AppleScript libraries - [Link](https://github.com/AppleScript-Library-Project/library-listing)
+- Mac Scripting Guide - [Link](https://developer.apple.com/library/archive/documentation/LanguagesUtilities/Conceptual/MacAutomationScriptingGuide/index.html#//apple_ref/doc/uid/TP40016239-CH56-SW1)
 
 ### Free Scripts / Software
-- Peter Kahrel - [https://creativepro.com/indesignscripts/](https://creativepro.com/indesignscripts/)
-- indiscripts - [https://indiscripts.com](https://indiscripts.com)
-- Keith Gilbert - [https://www.gilbertconsulting.com/scripts](https://www.gilbertconsulting.com/scripts) 
+- Peter Kahrel - [Link](https://creativepro.com/indesignscripts/)
+- indiscripts - [Link](https://indiscripts.com)
+- Keith Gilbert - [Link](https://www.gilbertconsulting.com/scripts) 
 	- Setup script is a list of preferences, very useful
-- id-Extras - [https://www.id-extras.com](https://www.id-extras.com)
-- in-tools - [http://in-tools.com/products/scripts/](http://in-tools.com/products/scripts/)
-- Mars Premedia - [https://www.marspremedia.com/software/indesign/](https://www.marspremedia.com/software/indesign/)
-- Kerntiff Publishing Systems - <https://www.kerntiff.co.uk/free-stuff>
-- Roland Dreger - [https://github.com/RolandDreger/indesign-script-list](https://github.com/RolandDreger/indesign-script-list)
-- Kasyan - [https://kasyan-servetsky.github.io](https://kasyan-servetsky.github.io)
-- Silicon Publishing - [https://www.siliconpublishing.com/blog/free-indesign-scripts/](https://www.siliconpublishing.com/blog/free-indesign-scripts/)
-- Creative Pro - [https://creativepro.com/links_resources/](https://creativepro.com/links_resources/)
-- InDesign Community Script Project - [https://github.com/AdobeInDesignScripts/directory](https://github.com/AdobeInDesignScripts/directory)
-- Script Debugger - <https://latenightsw.com>
-- Basil.js [ExtendScript library] - <https://basiljs2.netlify.app>
-- Shane Stanley’s AppleScript Libraries - <https://latenightsw.com/freeware/>
+- id-Extras - [Link](https://www.id-extras.com)
+- in-tools - [Link](http://in-tools.com/products/scripts/)
+- Mars Premedia - [Link](https://www.marspremedia.com/software/indesign/)
+- Kerntiff Publishing Systems - [Link](https://www.kerntiff.co.uk/free-stuff)
+- Roland Dreger - [Link](https://github.com/RolandDreger/indesign-script-list)
+- Kasyan - [Link](https://kasyan-servetsky.github.io)
+- Silicon Publishing - [Link](https://www.siliconpublishing.com/blog/free-indesign-scripts/)
+- Creative Pro - [Link](https://creativepro.com/links_resources/)
+- InDesign Community Script Project - [Link](https://github.com/AdobeInDesignScripts/directory)
+- Script Debugger - [Link](https://latenightsw.com)
+- Basil.js [ExtendScript library] - [Link](https://basiljs2.netlify.app)
+- Shane Stanley’s AppleScript Libraries - [Link](https://latenightsw.com/freeware/)
 
 ### Websites
-- InDesign Special Characters and Metacharacters (PDF) - <https://www.indiscripts.com//blog/public/data/idcs4-special-characters/en_InDesignCS4-CS5-SpecialChars.pdf>
-- AppleScript Key Codes - <https://eastmanreference.com/complete-list-of-applescript-key-codes>
-- Kari Janson XML Scripting Guide - <https://carijansen.com/indesign-xml-reference-guide/>
-- Scripting MacOS with Javascript - <https://mikebian.co/scripting-macos-with-javascript-automation/>
+- InDesign Special Characters and Metacharacters (PDF) - [Link](https://www.indiscripts.com//blog/public/data/idcs4-special-characters/en_InDesignCS4-CS5-SpecialChars.pdf)
+- AppleScript Key Codes - [Link](https://eastmanreference.com/complete-list-of-applescript-key-codes)
+- Kari Janson XML Scripting Guide - [Link](https://carijansen.com/indesign-xml-reference-guide/)
+- Scripting MacOS with Javascript - [Link](https://mikebian.co/scripting-macos-with-javascript-automation/)
 
 ### Books
 - *InDesign CS5 Automation Using XML & JavaScript* by Grant Gamble
 - _AppleScript 1-2-3_ by Sal Soghoian
 - _JavaScript for InDesign_ by Peter Kahrel
-- *AppleScripting Adobe InDesign* - <https://yourscriptdr.com/applescript/>
+- _AppleScripting Adobe InDesign_ - [Link](https://yourscriptdr.com/applescript/)
 
 
 ## Book design
@@ -64,17 +64,17 @@ _AppleScript_
 - _Mastering Regular Expressions_ by Jeffrey Friedl
 
 ### Websites
-- Fit Baseline - [https://fitbaseline.com](https://fitbaseline.com)
-- Keep Options - <https://www.ikkydesign.com/the-power-of-keep-options/>
-- Text Justification settings - <https://type-ed.com/resources/rag-right/2015/10/01/secret-setting-balanced-block-copy>
-- regex101 - [https://regex101.com](https://regex101.com)
-- Symbl - <https://symbl.cc>
+- Fit Baseline - [Link](https://fitbaseline.com)
+- Keep Options - [Link](https://www.ikkydesign.com/the-power-of-keep-options/)
+- Text Justification settings - [Link](https://type-ed.com/resources/rag-right/2015/10/01/secret-setting-balanced-block-copy)
+- regex101 - [Link](https://regex101.com)
+- Symbl - [Link](https://symbl.cc)
 
 ### Free Scripts
 - Multi-Find/Change [https://www.automatication.com/?id=24#install](https://www.automatication.com/?id=24#install)
-- Note Navigator - <https://www.kerntiff.co.uk/free-stuff/notenavigator>
-- StyLighter - <https://www.indiscripts.com/post/2013/11/stylighter-1-4-for-indesign-cs4-cs5-cs6-cc>
-- setUpBaselineGrid - <https://github.com/RolandDreger/indesign-set-up-baseline-grid>
+- Note Navigator - [Link](https://www.kerntiff.co.uk/free-stuff/notenavigator)
+- StyLighter - [Link](https://www.indiscripts.com/post/2013/11/stylighter-1-4-for-indesign-cs4-cs5-cs6-cc)
+- setUpBaselineGrid - [Link](https://github.com/RolandDreger/indesign-set-up-baseline-grid)
 
 ### Inspiration
 - _House of Leaves_ by Mark Danielewski
