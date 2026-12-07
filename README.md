@@ -9,7 +9,7 @@ _ExtendScript_
 - Adobe CC Extensibility Directory - [Link](https://docsforadobe.dev)
 - InDesign CS3 Object Model - [Link](https://documentation.help/InDesign-CS3/pe_ExportFormat.html)
 - Adobe Extend Scripting Guide - [Link](https://extendscript.docsforadobe.dev)
-- Peter Kahrel ScriptUI Guide - [https://indd.adobe.com/view/a0207571-ff5b-4bbf-a540-07079bd21d75](https://indd.adobe.com/view/a0207571-ff5b-4bbf-a540-07079bd21d75)
+- Peter Kahrel ScriptUI Guide - [Link](https://indd.adobe.com/view/a0207571-ff5b-4bbf-a540-07079bd21d75)
 - ScriptUI by Joonas - [Link](https://scriptui.joonas.me) (only works in Chrome) & [Github](https://github.com/joonaspaakko/ScriptUI-Dialog-Builder-Joonas)
 	- GUI ExtendScript ScriptUI builder
 
@@ -71,7 +71,7 @@ _AppleScript_
 - Symbl - [Link](https://symbl.cc)
 
 ### Free Scripts
-- Multi-Find/Change [https://www.automatication.com/?id=24#install](https://www.automatication.com/?id=24#install)
+- Multi-Find/Change [Link](https://www.automatication.com/?id=24#install)
 - Note Navigator - [Link](https://www.kerntiff.co.uk/free-stuff/notenavigator)
 - StyLighter - [Link](https://www.indiscripts.com/post/2013/11/stylighter-1-4-for-indesign-cs4-cs5-cs6-cc)
 - setUpBaselineGrid - [Link](https://github.com/RolandDreger/indesign-set-up-baseline-grid)
