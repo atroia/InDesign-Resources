@@ -1,6 +1,6 @@
 # InDesign Resources
 
-A collection of books and websites that are my go-to's when I need inspiration or have questions on book design or scripting in InDesign. Some of the AppleScript delves more into Mac automation which is very helpful to know and be able to utilize for productivity especially if you pair it with something like Alfred or Automator, it can be quite powerful.
+This is a collection of books and websites that are my go-to's when I need inspiration or have questions on book design or scripting in InDesign. Some of the AppleScript delves more into Mac automation which is very helpful to know and be able to utilize for productivity especially if you pair it with something like Alfred or Automator, it can be quite powerful.
 
 ## Scripting
 ### Object Models / Guides
