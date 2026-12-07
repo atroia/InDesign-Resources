@@ -1,7 +1,7 @@
 # InDesign Resources
 
 ## Scripting
-### OM / Guides
+### Object Models / Guides
 _ExtendScript_
 - Current InDesign Object Model - <https://www.indesignjs.de/indesignapi/indesign/>
 - InDesign CS3 Object Model - <https://documentation.help/InDesign-CS3/pe_ExportFormat.html>
