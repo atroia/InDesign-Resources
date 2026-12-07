@@ -58,7 +58,7 @@ _AppleScript_
 - _On Book Design_ by Richard Hendel
 - _Designing Books: Practice and Theory_ by Jost Hochuli & Robin Kinross
 - _The Design of Books_ by Debbie Berne
-- _Mastering Regular Expressions_ by
+- _Mastering Regular Expressions_ by Jeffrey Friedl
 
 ### Websites
 - Fit Baseline - [https://fitbaseline.com](https://fitbaseline.com)
