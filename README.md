@@ -11,6 +11,8 @@ _ExtendScript_
 	- GUI ExtendScript ScriptUI builder - only works in Chrome
 
 _AppleScript_
+- AppleScript Language Guide - <https://developer.apple.com/library/archive/documentation/AppleScript/Conceptual/AppleScriptLangGuide/introduction/ASLR_intro.html>
+- InDesign CS6 Applescripting Guide (PDF) - <https://applescriptlibrary.wordpress.com/wp-content/uploads/2013/11/indesign_scriptingguide_as.pdf>
 
 ### Free Scripts
 - Peter Kahrel - [https://creativepro.com/indesignscripts/](https://creativepro.com/indesignscripts/)
@@ -29,6 +31,8 @@ _AppleScript_
 
 ### Books
 - *InDesign CS5 Automation Using XML & JavaScript* by Grant Gamble
+- *AppleScripting Adobe InDesign* - <https://yourscriptdr.com/applescript/>
+- *AppleScript 1-2-3* by Sal Soghoian
 
 
 ## Book design
