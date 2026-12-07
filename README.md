@@ -19,9 +19,9 @@ _AppleScript_
 - AppleScript Foundation framework - <https://developer.apple.com/documentation/foundation>
 - AppleScript Library Examples - <https://macosxautomation.com/mavericks/libraries/examples.html>
 - Introduction to AppleScript libraries - <https://github.com/AppleScript-Library-Project/library-listing>
+- Mac Scripting Guide - <https://developer.apple.com/library/archive/documentation/LanguagesUtilities/Conceptual/MacAutomationScriptingGuide/index.html#//apple_ref/doc/uid/TP40016239-CH56-SW1>
 
 ### Free Scripts / Software
-- Script Debugger - <https://latenightsw.com>
 - Peter Kahrel - [https://creativepro.com/indesignscripts/](https://creativepro.com/indesignscripts/)
 - indiscripts - [https://indiscripts.com](https://indiscripts.com)
 - Keith Gilbert - [https://www.gilbertconsulting.com/scripts](https://www.gilbertconsulting.com/scripts) 
@@ -35,15 +35,19 @@ _AppleScript_
 - Silicon Publishing - [https://www.siliconpublishing.com/blog/free-indesign-scripts/](https://www.siliconpublishing.com/blog/free-indesign-scripts/)
 - Creative Pro - [https://creativepro.com/links_resources/](https://creativepro.com/links_resources/)
 - InDesign Community Script Project - [https://github.com/AdobeInDesignScripts/directory](https://github.com/AdobeInDesignScripts/directory)
+- Script Debugger - <https://latenightsw.com>
+- Basil.js [ExtendScript library] - <https://basiljs2.netlify.app>
+- Shane Stanley’s AppleScript Libraries - <https://latenightsw.com/freeware/>
 
 ### Websites
 - AppleScript Key Codes - <https://eastmanreference.com/complete-list-of-applescript-key-codes>
 - Kari Janson XML Scripting Guide - <https://carijansen.com/indesign-xml-reference-guide/>
+- Scripting MacOS with Javascript - <https://mikebian.co/scripting-macos-with-javascript-automation/>
 
 ### Books
 - *InDesign CS5 Automation Using XML & JavaScript* by Grant Gamble
 - _AppleScript 1-2-3_ by Sal Soghoian
-- _Javascript for InDesign_ by Peter Kahrel
+- _JavaScript for InDesign_ by Peter Kahrel
 - *AppleScripting Adobe InDesign* - <https://yourscriptdr.com/applescript/>
 
 
@@ -60,6 +64,7 @@ _AppleScript_
 - _On Book Design_ by Richard Hendel
 - _Designing Books: Practice and Theory_ by Jost Hochuli & Robin Kinross
 - _The Design of Books_ by Debbie Berne
+- _Stop Stealing Sheep & found out how type works_ by Erik Spiekermann 
 - _Mastering Regular Expressions_ by Jeffrey Friedl
 
 ### Websites
@@ -72,9 +77,19 @@ _AppleScript_
 ### Inspiration
 - _House of Leaves_ by Mark Danielewski
 - _Destinations: Essays from Rolling Stone_ by Jan Morris
-- _In Suspension_ by John C. Tarpey
+- _In Suspension: Short Stories + Type Tangents_ by John C. Tarpey
 - _The End of Print_ by David Carson
 - _MTIV: Process, Inspiration, and Practice for the New Media Designer_ by Hillman Curtis
 - _watching words move_ by Ivan Chermayeff
 - _ABC3D_ by Marion Bataille
-
+- _Seventy-nine Short Essays on Design_ by Michael Bierut
+- _Steal Like an Artist_ by Austin Kleon
+- _Creativity: A Short and Cheerful Guide_ by John Cleese
+- _Bird by Bird_ by Anne Lamott
+- _The Creative Habit_ by Twyla Tharp
+- _The Secret Lives of Color_ by Kassia St. Clair
+- _The Alphabet Abecedarium_ by Richard A Firmage
+- _We Need Your Art: Stop Messing Around and Make Something_ by Amie McNee
+- _The Art of You: The Essential Guidebook for Reclaiming You Creativity_ by James McCrae
+- _The Creative Act: A Way of Being_ by Rick Rubin
+- _The War of Art_ by Steven Pressfield
