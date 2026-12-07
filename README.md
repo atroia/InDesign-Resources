@@ -52,11 +52,6 @@ _AppleScript_
 
 
 ## Book design
-### Free Scripts
-- Multi-Find/Change [https://www.automatication.com/?id=24#install](https://www.automatication.com/?id=24#install)
-- Note Navigator - <https://www.kerntiff.co.uk/free-stuff/notenavigator>
-- StyLighter - <https://www.indiscripts.com/post/2013/11/stylighter-1-4-for-indesign-cs4-cs5-cs6-cc>
-- setUpBaselineGrid - <https://github.com/RolandDreger/indesign-set-up-baseline-grid>
 
 ### Books
 - _The Complete Manual of Typography_ by James Felici - <https://www.peachpit.com/store/complete-manual-of-typography-a-guide-to-setting-perfect-9780321773265> & [Internet Archive](https://archive.org/details/completemanualof0000feli)
@@ -73,6 +68,12 @@ _AppleScript_
 - Text Justification settings - <https://type-ed.com/resources/rag-right/2015/10/01/secret-setting-balanced-block-copy>
 - regex101 - [https://regex101.com](https://regex101.com)
 - Symbl - <https://symbl.cc>
+
+### Free Scripts
+- Multi-Find/Change [https://www.automatication.com/?id=24#install](https://www.automatication.com/?id=24#install)
+- Note Navigator - <https://www.kerntiff.co.uk/free-stuff/notenavigator>
+- StyLighter - <https://www.indiscripts.com/post/2013/11/stylighter-1-4-for-indesign-cs4-cs5-cs6-cc>
+- setUpBaselineGrid - <https://github.com/RolandDreger/indesign-set-up-baseline-grid>
 
 ### Inspiration
 - _House of Leaves_ by Mark Danielewski
