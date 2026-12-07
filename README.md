@@ -31,8 +31,8 @@ _AppleScript_
 
 ### Books
 - *InDesign CS5 Automation Using XML & JavaScript* by Grant Gamble
-- *AppleScripting Adobe InDesign* - <https://yourscriptdr.com/applescript/>
 - *AppleScript 1-2-3* by Sal Soghoian
+- *AppleScripting Adobe InDesign* - <https://yourscriptdr.com/applescript/>
 
 
 ## Book design
