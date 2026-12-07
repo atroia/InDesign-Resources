@@ -1,5 +1,7 @@
 # InDesign Resources
 
+A collection of books and websites that are my go-to's when I need inspiration or have questions on book design or scripting in InDesign.
+
 ## Scripting
 ### Object Models / Guides
 _ExtendScript_
@@ -8,8 +10,8 @@ _ExtendScript_
 - InDesign CS3 Object Model - <https://documentation.help/InDesign-CS3/pe_ExportFormat.html>
 - Adobe Extend Scripting Guide - <https://extendscript.docsforadobe.dev>
 - Peter Kahrel ScriptUI Guide - [https://indd.adobe.com/view/a0207571-ff5b-4bbf-a540-07079bd21d75](https://indd.adobe.com/view/a0207571-ff5b-4bbf-a540-07079bd21d75)
-- ScriptUI by Joonas - <https://scriptui.joonas.me> & [Github](https://github.com/joonaspaakko/ScriptUI-Dialog-Builder-Joonas)
-	- GUI ExtendScript ScriptUI builder - only works in Chrome
+- ScriptUI by Joonas - <https://scriptui.joonas.me> (only works in Chrome) & [Github](https://github.com/joonaspaakko/ScriptUI-Dialog-Builder-Joonas)
+	- GUI ExtendScript ScriptUI builder
 
 _AppleScript_
 - AppleScript Language Guide - <https://developer.apple.com/library/archive/documentation/AppleScript/Conceptual/AppleScriptLangGuide/introduction/ASLR_intro.html>
