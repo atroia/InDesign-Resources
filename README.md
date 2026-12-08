@@ -77,21 +77,27 @@ _AppleScript_
 - setUpBaselineGrid - [Link](https://github.com/RolandDreger/indesign-set-up-baseline-grid)
 
 ### Inspiration
-- _House of Leaves_ by Mark Danielewski
-- _Destinations: Essays from Rolling Stone_ by Jan Morris
+- _House of Leaves_ by Mark Danielewski  
+This book raises the bar for book design, it even has its own soundtrack created by the author
+- _Destinations: Essays from Rolling Stone_ by Jan Morris  
+I literally bought this book for the drop caps.
 - _In Suspension: Short Stories + Type Tangents_ by John C. Tarpey
-- _The End of Print_ by David Carson
+- _The End of Print: The Grafik Design of David Carson_ by Lewis Blackwell and David Carson  
+I love post-post modernism, very grungy and just throws the rules of design out the window.
 - _MTIV: Process, Inspiration, and Practice for the New Media Designer_ by Hillman Curtis
+One of my favorite books from college. RIP Hillman Curtis
 - _watching words move_ by Ivan Chermayeff
 - _ABC3D_ by Marion Bataille
 - _Seventy-nine Short Essays on Design_ by Michael Bierut
-- _Steal Like an Artist_ by Austin Kleon
+- _Steal Like an Artist_ by Austin Kleon  
+This is one of my favorite books on creativity. The whole series is phenomenal.
 - _Creativity: A Short and Cheerful Guide_ by John Cleese
 - _Bird by Bird_ by Anne Lamott
-- _The Creative Habit_ by Twyla Tharp
+- _The Creative Habit: Learn It and Use It for Life_ by Twyla Tharp
 - _The Secret Lives of Color_ by Kassia St. Clair
-- _The Alphabet Abecedarium_ by Richard A Firmage
+- _The Alphabet Abecedarium_ by Richard A. Firmage
 - _We Need Your Art: Stop Messing Around and Make Something_ by Amie McNee
 - _The Art of You: The Essential Guidebook for Reclaiming You Creativity_ by James McCrae
 - _The Creative Act: A Way of Being_ by Rick Rubin
 - _The War of Art_ by Steven Pressfield
+- _The Artists Way_ by Julia Cameron
