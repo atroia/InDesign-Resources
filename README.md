@@ -71,10 +71,14 @@ _AppleScript_
 - Symbl - [Link](https://symbl.cc)
 
 ### Free Scripts
-- Multi-Find/Change [Link](https://www.automatication.com/?id=24#install)
-- Note Navigator - [Link](https://www.kerntiff.co.uk/free-stuff/notenavigator)
-- StyLighter - [Link](https://www.indiscripts.com/post/2013/11/stylighter-1-4-for-indesign-cs4-cs5-cs6-cc)
-- setUpBaselineGrid - [Link](https://github.com/RolandDreger/indesign-set-up-baseline-grid)
+- **Multi-Find/Change** [Link](https://www.automatication.com/?id=24#install)  
+I use a lot of Text and Grep queries, this script allows me to link multiple saved queries together to do at once.
+- **Note Navigator** - [Link](https://www.kerntiff.co.uk/free-stuff/notenavigator)  
+As someone who uses Assignments and Notes a lot, this script is super helpful.
+- **StyLighter** - [Link](https://www.indiscripts.com/post/2013/11/stylighter-1-4-for-indesign-cs4-cs5-cs6-cc)  
+Color code any paragraph or character style. I use this mostly for superscripts to see them easier.
+- **setUpBaselineGrid** - [Link](https://github.com/RolandDreger/indesign-set-up-baseline-grid)  
+A great script for setting up grids, even if just for alignment purposes. Let's be honest the baseline grid settings in the Preferences pane is a pane to tweak.
 
 ### Inspiration
 - _House of Leaves_ by Mark Danielewski  
