@@ -59,12 +59,12 @@ _AppleScript_
 This book is an amazing book on book design, though it is OOP (Out of print) so if you find a copy for a decent price, grab it. Right now they are going for $100+ used and even $1000 new on Amazon.
 - _On Book Design_ by Richard Hendel
 - _Designing Books: Practice and Theory_ by Jost Hochuli & Robin Kinross
-- _The Complete Manual of Typography_ by James Felici - [Internet Archive](https://archive.org/details/completemanualof0000feli)
-  This isn't necessarily a book on book design but it has a lot of info essential to book design so I would group it with the four above as great books on book design.
+- _The Complete Manual of Typography_ by James Felici - [Internet Archive](https://archive.org/details/completemanualof0000feli)  
+  This isn't necessarily a book on book design as it is on the essentials of typography but it has a lot of info essential to book design so I would group it with the four above as great books on book design.
 - _Stop Stealing Sheep & found out how type works_ by Erik Spiekermann 
-- _Mastering Regular Expressions_ by Jeffrey Friedl
-  Regular Expressions, RegEx, and Grep are highly powerful and InDesign's engine is really good for allowing a lot of RegEx expressions in Find/Change. I learned some on my own and when I did ebooks full time it was essential. I still will push people to learn it, it's really handy. This book is like the definitive guide to RegEx.
-- _The Design of Books_ by Debbie Berne
+- _Mastering Regular Expressions_ by Jeffrey Friedl  
+  Regular Expressions (RegEx) and Grep are highly powerful and InDesign's engine is really good for allowing a lot of RegEx in Find/Change. I learned some on my own and when I did ebooks full time it was essential. I still will push people to learn it, it's really handy and powerful. This book is like the definitive guide to RegEx.
+- _The Design of Books_ by Debbie Berne  
   At best this is a basic book of book design, it's ok for beginners, but I won't say its on the level of the books above.
 
 ### Websites
