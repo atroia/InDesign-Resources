@@ -56,7 +56,7 @@ _AppleScript_
 
 ### Books
 - _The Form of the Book: Essays on the Morality of Good Design_ (1991) by Jan Tschichold - [Internet Archive](https://ia601506.us.archive.org/10/items/the-form-of-the-book-jan-tschichold/The%20Form%20of%20the%20Book%20%28Jan%20Tschichold%29.pdf)  
-This book is an amazing book on book design, though it is OOP (Out of print) so if you find a copy for a decent price, grab it. Right now they are going for $100+ used and even $1000 new on Amazon.
+This book is an amazing book on book design, though it is OOP (Out of print) so if you find a copy for a decent price, grab it. Right now they are going for about $100+ used and about $1400+ new on Amazon.
 - _On Book Design_ by Richard Hendel
 - _Designing Books: Practice and Theory_ by Jost Hochuli & Robin Kinross
 - _The Complete Manual of Typography_ by James Felici - [Internet Archive](https://archive.org/details/completemanualof0000feli)  
@@ -64,8 +64,6 @@ This book is an amazing book on book design, though it is OOP (Out of print) so 
 - _Stop Stealing Sheep & found out how type works_ by Erik Spiekermann 
 - _Mastering Regular Expressions_ by Jeffrey Friedl  
   Regular Expressions (RegEx) and Grep are highly powerful and InDesign's engine is really good for allowing a lot of RegEx in Find/Change. I learned some on my own and when I did ebooks full time it was essential. I still will push people to learn it, it's really handy and powerful. This book is like the definitive guide to RegEx.
-- _The Design of Books_ by Debbie Berne  
-  At best this is a basic book of book design, it's ok for beginners, but I won't say its on the level of the books above.
 
 ### Websites
 - Fit Baseline - [Link](https://fitbaseline.com)
